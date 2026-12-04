@@ -1,10 +1,9 @@
 <div align="center">
 
-<img
-  src="./asset/banner.svg"
-  width="100%"
-  alt="Frank Teheran — Backend & AI Software Engineer"
-/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Franks2103/Franks2103/raw/samsara/samsara-dark.gif">
+  <img alt="samsara.exe" src="https://github.com/Franks2103/Franks2103/raw/samsara/samsara.gif">
+</picture>
 
 <br />
 
